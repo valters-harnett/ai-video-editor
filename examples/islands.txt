@@ -1,0 +1,6 @@
+#000     0.42-    2.10 ( 1.7s, gap 0.42)  So today I want to- uh
+#001     3.05-    6.88 ( 3.8s, gap 0.95)  Today I want to show you how I edit a whole video in five minutes.
+#002     7.40-    9.02 ( 1.6s, gap 0.52)  It starts with one idea,
+#003     9.31-   11.75 ( 2.4s, gap 0.29)  every cut has to land in silence.
+#004    12.90-   14.10 ( 1.2s, gap 1.15)  Hmm, let me start again.
+#005    15.02-   18.40 ( 3.4s, gap 0.92)  If you cut inside a word, people hear it straight away.

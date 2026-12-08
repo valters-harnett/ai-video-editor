@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-video-editor"
+version = "0.1.0"
+description = "AI video editor: turn a raw talking-head recording into a clean edit - best takes only, cuts only in silence, every join checked twice, word-by-word captions."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Valters Harnett" }]
+requires-python = ">=3.9"
+keywords = ["video editing", "ai video editor", "talking head", "whisper", "faster-whisper", "ffmpeg",
+            "auto cut", "silence removal", "jump cut", "captions", "subtitles", "claude code", "agent skill"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Multimedia :: Video :: Non-Linear Editor",
+    "Environment :: Console",
+]
+dependencies = ["numpy>=1.22", "faster-whisper>=1.0"]
+
+[project.optional-dependencies]
+gaze = ["opencv-python-headless>=4.6"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+aive = "aive.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

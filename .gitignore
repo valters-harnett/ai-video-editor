@@ -1,0 +1,50 @@
+# media - never commit footage or renders
+*.mov
+*.mp4
+*.m4v
+*.mkv
+*.avi
+*.webm
+*.mts
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.gif
+!docs/*.gif
+
+# work folders, exports, models
+work/
+exports/
+out/
+renders/
+models/
+*.bin
+*.pt
+*.onnx
+_segs/
+
+# secrets
+.env
+.env.*
+*.key
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# os / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

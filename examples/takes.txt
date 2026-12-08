@@ -1,0 +1,16 @@
+# A takes list for `aive cut` (or `aive edit --takes examples/takes.txt`).
+# Island numbers come from work/<name>/islands.txt. Items play in the order written.
+#
+#   N         island N whole
+#   N-M       islands N..M as one continuous span (natural pauses kept, long ones capped at 0.7 s)
+#   N@a-b     only raw seconds a..b of island N (drop a false start inside an island)
+#
+# Rule: keep the LAST clean, complete take of each line.
+
+1            # hook - the first two attempts (#0) stumbled
+2-3          # one sentence with a natural mid-sentence pause
+5            # #4 was "Hmm, let me start again"
+9            # third attempt at the same line (#7, #8 restarted)
+11 12 14
+17@62.40-66.10   # island 17 starts with "So- so"; keep from 62.40 s
+19 23 26 28

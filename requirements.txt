@@ -1,0 +1,4 @@
+numpy>=1.22
+faster-whisper>=1.0
+# optional: --gaze (trim script read-downs)
+# opencv-python-headless>=4.6
