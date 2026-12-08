@@ -13,9 +13,7 @@ aive edit raw.mov               # -> work/raw/final.mp4
 
 ## Demo
 
-> **GIF goes here.** Left: the raw recording with a stumbled first take, a "hmm, let me start again" and long pauses. Right: the `aive` edit of the same clip, the restarts gone, the lines flowing at 1.2x, the spoken word lighting up in the captions. Below it, a terminal recording of `aive check` printing every join with its silence before / after and `RESULT: 0 problem(s) flagged`.
->
-> Add it as `docs/demo.gif` (it is the one media file `.gitignore` lets through).
+![aive: raw recording in, finished edit out. Best take of every line, cuts only in silence, every cut checked twice, word-by-word captions](docs/how-it-works.png)
 
 ---
 
@@ -36,7 +34,7 @@ aive edit raw.mov               # -> work/raw/final.mp4
 Requirements: Python 3.9+, FFmpeg (with libass, which standard builds include) on your `PATH`.
 
 ```bash
-git clone <this repo> ai-video-editor
+git clone https://github.com/valters-harnett/ai-video-editor.git
 cd ai-video-editor
 pip install -e .                 # installs the `aive` command
 pip install -e ".[gaze]"         # optional: --gaze (needs OpenCV)
@@ -193,3 +191,7 @@ src/aive/
 ## License
 
 [MIT](LICENSE) © 2026 Valters Harnett
+
+---
+
+Built by **[Valters Harnett](https://valtersharnett.com)**, entrepreneur and AI founder. Follow the build on [LinkedIn](https://www.linkedin.com/in/valters-harnett) and [X](https://x.com/Koexu_).

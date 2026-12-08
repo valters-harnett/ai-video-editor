@@ -13,6 +13,7 @@
 *.flac
 *.gif
 !docs/*.gif
+!docs/*.png
 
 # work folders, exports, models
 work/
